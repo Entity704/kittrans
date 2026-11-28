@@ -54,7 +54,7 @@ def wrap_text(
 
             width += char_width
 
-        lines[row] = indent_str + lines[row]
+        lines[row] = indent_str + lines[row].rstrip()
         row += 1
 
     return lines
