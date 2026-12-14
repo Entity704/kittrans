@@ -1,7 +1,14 @@
 import re
 import unicodedata
 
-ANSI_SGR_RE = re.compile(r'\033\[[0-9;]*m')
+ANSI_RE = re.compile(
+    r"\x1B\](?:P[\dA-Fa-f]{7}|R)(?:\x07|(?:\x1B\\|\x9C))?|"
+    + r"(?:\x1B\]|\x9D)[^\x07\x18\x1A\x1B\x80-\x9F]*(?:\x07|(?:\x1B\\|\x9C))|"
+    + r"(?:\x1B[PX^_k]|[\x90\x98\x9E\x9F])[^\x18\x1A\x1B\x80-\x9F]*(?:\x1B\\|\x9C)|"
+    + r"(?:\x1B\[|\x9B)[\x30-\x3F]*[\x20-\x2F]*[\x40-\x7E]|"
+    + r"\x1B(?:[\x20-\x2F]+[\x30-\x7E]|[\dA-PR-TZcf-oq-uy=><~|}])"
+)
+ANSI_SGR_RE = re.compile(r'\033\[[0-9:;]*m')
 
 SPECIAL_WIDTH_MAP = {
     '“': 'H',
