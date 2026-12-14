@@ -48,6 +48,7 @@ def main(args: list[str]) -> str:
                 break
     else:
         handler = handlers.TranslationHandler(text, context)
+        kittens.tui.loop.Loop().loop(handler)
 
     return ''
 
