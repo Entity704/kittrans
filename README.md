@@ -5,7 +5,6 @@
 A simple translator for [Kitty](https://sw.kovidgoyal.net/kitty/) terminal emulator.
 
 [![Release](https://img.shields.io/github/v/release/Entity704/kittrans?style=flat-square&logo=github&logoColor=979DA4&label=Release&labelColor=24292E&color=blue)](https://github.com/Entity704/kittrans/releases/latest)
-![WIP](https://img.shields.io/badge/Status-Work%20in%20Progress-orange?style=flat-square&labelColor=24292E)
 
 
 ## Setting up
